@@ -1,0 +1,6 @@
+{
+  "name": "W88",
+  "description": "W88 অফিসিয়াল অ্যাপ ল্যান্ডিং পেজ — দ্রুত ইনস্টলেশন, রিভিউ এবং ডাটা সুরক্ষা তথ্য।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
